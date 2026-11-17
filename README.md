@@ -32,3 +32,5 @@ Ready-to-use **AI automation workflows**, **n8n templates**, and **scripts** fro
 ### 🤝 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rannelle_Toledo-0A66C2?style=flat-square)](https://www.linkedin.com/in/rannelle-toledo-19b154285)
+[![Facebook](https://img.shields.io/badge/Facebook-RNL02-0866FF?style=flat-square&logo=facebook&logoColor=white)](https://www.facebook.com/RNL02)
+[![Instagram](https://img.shields.io/badge/Instagram-rnlgwp__-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/rnlgwp_)
