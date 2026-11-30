@@ -19,11 +19,19 @@
 ![Google Apps Script](https://img.shields.io/badge/Apps_Script-4285F4?style=flat-square&logo=google&logoColor=white)
 ![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Webcake](https://img.shields.io/badge/Webcake-555555?style=flat-square)
 
-### 📂 What you'll find here
+### 📂 Featured projects
 
-Ready-to-use **AI automation workflows**, **n8n templates**, and **scripts** from real e-commerce work, cleaned up so you can import and adapt them. New posts are on the way.
+| Project | What it does |
+|---|---|
+| [**meta-ads-watchdog**](https://github.com/BOSSRNL/meta-ads-watchdog) | Pauses Meta ad campaigns that overspend, flags possible account hacks, and switches to sale-day limits on paydays and double-day sales (11.11, 12.12). Python, with Discord alerts. |
+| [**webcake-pixel-currency-fix**](https://github.com/BOSSRNL/webcake-pixel-currency-fix) | Fixes older Webcake pages that send the invalid currency `PHP100`, which makes ROAS look about 60x too high. A snippet plus a read-only checker. |
+| [**webcake-funnel-loop**](https://github.com/BOSSRNL/webcake-funnel-loop) | Claude Code skill that builds a Webcake sales funnel (Pancake POS, Botcake, Meta Pixel) and checks the money path before you see it. |
+| [**Claude-Loop-Engineering**](https://github.com/BOSSRNL/Claude-Loop-Engineering) | Claude Code skill with three AI employees that build, review, and QA your work, backed by a never-again mistake registry. |
+
+Everything here comes from real e-commerce work and is cleaned up so you can adapt it. More templates are on the way.
 
 ### 🎯 How I work
 
